@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1023037972701",
+    "project_id": "dosecerta-8888b",
+    "storage_bucket": "dosecerta-8888b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1023037972701:android:aa49bfc793824036807b34",
+        "android_client_info": {
+          "package_name": "com.dosecerta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfKIAFj1jyELyiWDtXBQbiHcYFeRtAVAU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
